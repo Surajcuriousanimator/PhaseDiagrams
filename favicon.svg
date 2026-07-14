@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <clipPath id="tri"><path d="M32 7.75 L60 56.25 L4 56.25 Z"/></clipPath>
+    <radialGradient id="r" cx="0.5" cy="0.12" r="1.05">
+      <stop offset="0" stop-color="#e8321f"/><stop offset="0.7" stop-color="#e8321f" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g" cx="0.06" cy="0.88" r="1.05">
+      <stop offset="0" stop-color="#2bbd12"/><stop offset="0.7" stop-color="#2bbd12" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="y" cx="0.94" cy="0.88" r="1.05">
+      <stop offset="0" stop-color="#f2ca10"/><stop offset="0.7" stop-color="#f2ca10" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <!-- one equilateral triangle, smooth red–green–yellow gradient, no border, no centre mark -->
+  <g clip-path="url(#tri)">
+    <rect width="64" height="64" fill="#2bbd12"/>
+    <rect width="64" height="64" fill="url(#y)"/>
+    <rect width="64" height="64" fill="url(#r)"/>
+  </g>
+</svg>
